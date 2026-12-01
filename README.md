@@ -47,12 +47,3 @@ Three raw datasets were cleaned sequentially (**Customers → Products → Order
 * **Demographics:** The **56+ age group** contributes the highest spend (**₹329M**), with a balanced gender split (**53.1% Male** vs. **46.9% Female**) and an average of **25 orders per customer**.
 * **Top Cities:** **Vijayawada (₹26.7M)**, **Chennai (₹24.1M)**, and **Aurangabad (₹23.2M)** lead city-level sales.
 
----
-
-## Dashboard Previews
-*(Add your exported dashboard screenshots in the `images/` folder to display them here)*
-
-* **Data Model:** `images/data_model.png`
-* **Sales Overview:** `images/sales_overview.png`
-* **Product Analysis:** `images/product_analysis.png`
-* **Customer Analysis:** `images/customer_analysis.png`
