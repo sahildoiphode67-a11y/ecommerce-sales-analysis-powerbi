@@ -1,0 +1,181 @@
+ProductID,ProductName,Category,SubCategory,Price,Rating,Stock,Brand,SKU,AvailabilityStatus
+PROD1001,Dell Inspiron 3530,Electronics,Laptop,64990,4.3,24,Dell,ELC-LAP-DELL-3530,In Stock
+PROD1002,HP 15s Ryzen 5,Electronics,Laptop,52990,4.2,31,Hp,ELC-LAP-HP-15S,In Stock
+PROD1003,Lenovo IdeaPad Slim 3,Electronics,Laptop,47990,4.4,42,Lenovo,ELC-LAP-LEN-S3,In Stock
+PROD1004,ASUS Vivobook 15,Electronics,Laptop,56990,4.3,27,Asus,ELC-LAP-ASUS-VB15,In Stock
+PROD1005,Acer Aspire Lite,Electronics,Laptop,44990,4.1,35,Acer,ELC-LAP-ACER-AL,In Stock
+PROD1006,Apple MacBook Air M2,Electronics,Laptop,89990,4.7,16,Apple,ELC-LAP-APPLE-M2,In Stock
+PROD1007,Apple MacBook Air M3,Electronics,Laptop,104990,4.8,12,Apple,ELC-LAP-APPLE-M3,In Stock
+PROD1008,Lenovo LOQ Gaming,Electronics,Laptop,84990,4.6,14,Lenovo,ELC-LAP-LEN-LOQ,In Stock
+PROD1009,ASUS TUF Gaming F15,Electronics,Laptop,92990,4.5,11,Asus,ELC-LAP-ASUS-TUF,In Stock
+PROD1010,MSI Thin Gaming 15,Electronics,Laptop,77990,4.2,9,Msi,ELC-LAP-MSI-THIN,Limited Stock
+PROD1011,Acer Nitro V Gaming,Electronics,Laptop,89990,4.4,13,Acer,ELC-LAP-ACER-NITROV,In Stock
+PROD1012,HP Pavilion Plus,Electronics,Laptop,82990,4.5,19,Hp,ELC-LAP-HP-PAVPLUS,In Stock
+PROD1013,Lenovo ThinkPad E14,Electronics,Laptop,72990,4.6,15,Lenovo,ELC-LAP-LEN-E14,In Stock
+PROD1014,ASUS ROG Strix G16,Electronics,Laptop,134990,4.7,7,Asus,ELC-LAP-ASUS-G16,Limited Stock
+PROD1015,Apple MacBook Pro M3,Electronics,Laptop,169990,4.8,6,Apple,ELC-LAP-APPLE-PM3,Limited Stock
+PROD1016,Samsung Galaxy A35 5G,Electronics,Smartphone,27999,4.4,46,Samsung,ELC-PHN-SAM-A35,In Stock
+PROD1017,Samsung Galaxy S24 FE,Electronics,Smartphone,49999,4.6,28,Samsung,ELC-PHN-SAM-S24FE,In Stock
+PROD1018,Samsung Galaxy S24 Ultra,Electronics,Smartphone,129999,4.8,8,Samsung,ELC-PHN-SAM-S24U,Limited Stock
+PROD1019,Apple iPhone 15,Electronics,Smartphone,69900,4.7,21,Apple,ELC-PHN-APL-IP15,In Stock
+PROD1020,Apple iPhone 15 Pro,Electronics,Smartphone,129900,4.8,8,Apple,ELC-PHN-APL-IP15P,Limited Stock
+PROD1021,Apple iPhone 15 Plus,Electronics,Smartphone,79900,4.6,13,Apple,ELC-PHN-APL-IP15PL,In Stock
+PROD1022,OnePlus Nord 4,Electronics,Smartphone,29999,4.5,33,Oneplus,ELC-PHN-OP-NORD4,In Stock
+PROD1023,OnePlus 12R,Electronics,Smartphone,39999,4.6,25,Oneplus,ELC-PHN-OP-12R,In Stock
+PROD1024,Google Pixel 8a,Electronics,Smartphone,52999,4.5,17,Google,ELC-PHN-GGL-P8A,In Stock
+PROD1025,Vivo V40,Electronics,Smartphone,34999,4.4,39,Vivo,ELC-PHN-VIVO-V40,In Stock
+PROD1026,Xiaomi Redmi Note 13 Pro,Electronics,Smartphone,27999,4.3,52,Xiaomi,ELC-PHN-XIA-N13P,In Stock
+PROD1027,Realme 13 Pro,Electronics,Smartphone,28999,4.2,44,Realme,ELC-PHN-RLM-13P,In Stock
+PROD1028,Motorola Edge 50 Fusion,Electronics,Smartphone,22999,4.4,36,Motorola,ELC-PHN-MOTO-E50F,In Stock
+PROD1029,Nothing Phone 2a,Electronics,Smartphone,23999,4.3,29,Nothing,ELC-PHN-NTH-2A,In Stock
+PROD1030,iQOO Neo 9 Pro,Electronics,Smartphone,35999,4.5,22,Iqoo,ELC-PHN-IQ-N9P,In Stock
+PROD1031,Sony WH-1000XM5,Electronics,Headphones,29990,4.7,15,Sony,ELC-AUD-SON-XM5,In Stock
+PROD1032,JBL Tune 770NC,Electronics,Headphones,7999,4.5,58,Jbl,ELC-AUD-JBL-770NC,In Stock
+PROD1033,boAt Rockerz 550,Electronics,Headphones,1999,4.2,74,Boat,ELC-AUD-BOAT-R550,In Stock
+PROD1034,Sennheiser HD 450BT,Electronics,Headphones,10990,4.4,22,Sennheiser,ELC-AUD-SEN-450BT,In Stock
+PROD1035,Apple AirPods Pro 2,Electronics,Earbuds,24900,4.7,19,Apple,ELC-AUD-APL-APP2,In Stock
+PROD1036,Samsung Galaxy Buds FE,Electronics,Earbuds,9999,4.4,31,Samsung,ELC-AUD-SAM-BFE,In Stock
+PROD1037,OnePlus Buds 3,Electronics,Earbuds,5499,4.3,48,Oneplus,ELC-AUD-OP-BUDS3,In Stock
+PROD1038,Sony WF-C700N,Electronics,Earbuds,8490,4.5,26,Sony,ELC-AUD-SON-C700,In Stock
+PROD1039,JBL Wave Beam,Electronics,Earbuds,3499,4.2,61,Jbl,ELC-AUD-JBL-WBEAM,In Stock
+PROD1040,Nothing Ear,Electronics,Earbuds,7999,4.4,34,Nothing,ELC-AUD-NTH-EAR,In Stock
+PROD1041,LG 43-inch 4K Smart TV,Electronics,Television,38990,4.4,18,Lg,ELC-TV-LG-43UHD,In Stock
+PROD1042,Samsung 50-inch Crystal 4K,Electronics,Television,47990,4.5,14,Samsung,ELC-TV-SAM-50C4K,In Stock
+PROD1043,Sony Bravia 55-inch 4K,Electronics,Television,69990,4.6,9,Sony,ELC-TV-SON-55B4K,Limited Stock
+PROD1044,TCL 55-inch QLED,Electronics,Television,45990,4.3,17,Tcl,ELC-TV-TCL-55QLED,In Stock
+PROD1045,OnePlus 43-inch 4K TV,Electronics,Television,26999,4.2,25,Oneplus,ELC-TV-OP-43,In Stock
+PROD1046,Canon EOS R50,Electronics,Camera,68990,4.6,7,Canon,ELC-CAM-CAN-R50,Limited Stock
+PROD1047,Sony Alpha ZV-E10,Electronics,Camera,61990,4.5,8,Sony,ELC-CAM-SON-ZVE10,Limited Stock
+PROD1048,Nikon Z30,Electronics,Camera,74990,4.5,6,Nikon,ELC-CAM-NIK-Z30,Limited Stock
+PROD1049,GoPro HERO12 Black,Electronics,Action Camera,44990,4.6,12,Gopro,ELC-CAM-GOP-H12,In Stock
+PROD1050,DJI Osmo Action 4,Electronics,Action Camera,35990,4.5,10,Dji,ELC-CAM-DJI-OA4,In Stock
+PROD1051,LG 7 kg Front Load Washer,Home Appliances,Washing Machine,34990,4.5,11,Lg,HAP-WM-LG-7FL,In Stock
+PROD1052,Samsung 8 kg Fully Automatic Washer,Home Appliances,Washing Machine,39990,4.4,13,Samsung,HAP-WM-SAM-8FA,In Stock
+PROD1053,IFB 6.5 kg Front Load Washer,Home Appliances,Washing Machine,31990,4.3,16,Ifb,HAP-WM-IFB-65FL,In Stock
+PROD1054,Whirlpool 7 kg Top Load Washer,Home Appliances,Washing Machine,26990,4.2,20,Whirlpool,HAP-WM-WH-7TL,In Stock
+PROD1055,Whirlpool 265 L Double Door,Home Appliances,Refrigerator,32990,4.4,12,Whirlpool,HAP-REF-WH-265DD,In Stock
+PROD1056,LG 343 L Frost Free Refrigerator,Home Appliances,Refrigerator,44990,4.6,8,Lg,HAP-REF-LG-343FF,Limited Stock
+PROD1057,Samsung 236 L Double Door,Home Appliances,Refrigerator,28990,4.3,19,Samsung,HAP-REF-SAM-236DD,In Stock
+PROD1058,Godrej 236 L Refrigerator,Home Appliances,Refrigerator,27990,4.2,17,Godrej,HAP-REF-GOD-236,In Stock
+PROD1059,Voltas 1.5 Ton 5 Star AC,Home Appliances,Air Conditioner,42990,4.4,7,Voltas,HAP-AC-VOL-15-5S,Limited Stock
+PROD1060,LG 1.5 Ton 5 Star Split AC,Home Appliances,Air Conditioner,49990,4.6,6,Lg,HAP-AC-LG-15-5S,Limited Stock
+PROD1061,Daikin 1.5 Ton 5 Star AC,Home Appliances,Air Conditioner,47990,4.7,9,Daikin,HAP-AC-DAI-15-5S,In Stock
+PROD1062,Blue Star 1.5 Ton AC,Home Appliances,Air Conditioner,39990,4.4,11,Blue Star,HAP-AC-BST-15,In Stock
+PROD1063,Philips Air Fryer 4.1 L,Home Appliances,Air Fryer,7999,4.5,27,Philips,HAP-AF-PHL-41L,In Stock
+PROD1064,Prestige 4 L Air Fryer,Home Appliances,Air Fryer,4999,4.2,34,Prestige,HAP-AF-PRE-4L,In Stock
+PROD1065,Dyson V8 Cordless Vacuum,Home Appliances,Vacuum Cleaner,34900,4.5,5,Dyson,HAP-VC-DYS-V8,Limited Stock
+PROD1066,Eureka Forbes Quick Clean,Home Appliances,Vacuum Cleaner,7499,4.1,24,Eureka Forbes,HAP-VC-EF-QC,In Stock
+PROD1067,Philips 1000W Mixer Grinder,Home Appliances,Mixer Grinder,4299,4.4,42,Philips,HAP-MIX-PHL-1000,In Stock
+PROD1068,Bajaj Majesty OTG 22L,Home Appliances,Oven,5999,4.3,18,Bajaj,HAP-OVN-BAJ-22L,In Stock
+PROD1069,Havells 25L Microwave Oven,Home Appliances,Microwave,10990,4.4,12,Havells,HAP-MIC-HAV-25L,In Stock
+PROD1070,Morphy Richards 52L OTG,Home Appliances,Oven,9990,4.3,14,Morphy Richards,HAP-OVN-MR-52L,In Stock
+PROD1071,Philips HL7756 Mixer Grinder,Kitchen,Mixer Grinder,3499,4.4,51,Philips,KIT-MIX-PHL-7756,In Stock
+PROD1072,Bajaj GX8 Mixer Grinder,Kitchen,Mixer Grinder,2999,4.2,63,Bajaj,KIT-MIX-BAJ-GX8,In Stock
+PROD1073,Prestige PIC 20 Induction Cooktop,Kitchen,Induction Cooktop,2199,4.3,46,Prestige,KIT-IND-PRE-PIC20,In Stock
+PROD1074,Pigeon Induction Cooktop,Kitchen,Induction Cooktop,1799,4.1,71,Pigeon,KIT-IND-PIG-IC,In Stock
+PROD1075,Wonderchef Nutri-blend,Kitchen,Blender,2799,4.3,38,Wonderchef,KIT-BLD-WDC-NB,In Stock
+PROD1076,Havells Aqua Plus Kettle,Kitchen,Electric Kettle,1899,4.4,55,Havells,KIT-KET-HAV-AQ,In Stock
+PROD1077,Prestige Electric Kettle 1.5L,Kitchen,Electric Kettle,1499,4.2,64,Prestige,KIT-KET-PRE-15L,In Stock
+PROD1078,Borosil Electric Kettle 1.5L,Kitchen,Electric Kettle,1799,4.4,37,Borosil,KIT-KET-BOR-15L,In Stock
+PROD1079,Pigeon Electric Rice Cooker,Kitchen,Rice Cooker,2499,4.3,29,Pigeon,KIT-RIC-PIG-ERC,In Stock
+PROD1080,Panasonic Rice Cooker 1.8L,Kitchen,Rice Cooker,3299,4.5,21,Panasonic,KIT-RIC-PAN-18L,In Stock
+PROD1081,Wonderchef Granite Fry Pan,Kitchen,Cookware,1299,4.5,44,Wonderchef,KIT-CWK-WDC-FP,In Stock
+PROD1082,Hawkins Contura 3L Pressure Cooker,Kitchen,Pressure Cooker,2199,4.6,33,Hawkins,KIT-PRS-HAW-3L,In Stock
+PROD1083,Prestige Hard Anodised Kadai,Kitchen,Cookware,1899,4.3,27,Prestige,KIT-CWK-PRE-KAD,In Stock
+PROD1084,Milton Thermosteel Flask 1L,Kitchen,Flask,1199,4.4,58,Milton,KIT-FLS-MIL-1L,In Stock
+PROD1085,Cello Swift Bottle 1L,Kitchen,Bottle,699,4.2,83,Cello,KIT-BTL-CEL-1L,In Stock
+PROD1086,Bata Men's Formal Shoes,Fashion,Footwear,2499,4.2,47,Bata,FAS-FTW-BAT-MFS,In Stock
+PROD1087,BATA Women's Comfort Sandals,Fashion,Footwear,1599,4.3,52,Bata,FAS-FTW-BAT-WCS,In Stock
+PROD1088,Nike Air Max SC,Fashion,Footwear,8995,4.5,21,Nike,FAS-FTW-NIK-AMSC,In Stock
+PROD1089,Adidas Grand Court 2.0,Fashion,Footwear,5999,4.4,26,Adidas,FAS-FTW-ADI-GC20,In Stock
+PROD1090,Puma Caven 2.0,Fashion,Footwear,4999,4.3,32,Puma,FAS-FTW-PUM-CAV20,In Stock
+PROD1091,Skechers Go Walk Flex,Fashion,Footwear,6999,4.6,18,Skechers,FAS-FTW-SKE-GWF,In Stock
+PROD1092,Campus Men's Running Shoes,Fashion,Footwear,1899,4.2,49,Campus,FAS-FTW-CAM-RUN,In Stock
+PROD1093,Woodland Leather Boots,Fashion,Footwear,7499,4.5,13,Woodland,FAS-FTW-WDL-BOOT,In Stock
+PROD1094,Levi's Men's 511 Slim Jeans,Fashion,Clothing,3999,4.4,34,Levi'S,FAS-CLT-LEV-511,In Stock
+PROD1095,Levis Women's Straight Jeans,Fashion,Clothing,3499,4.3,29,Levis,FAS-CLT-LEV-WSJ,In Stock
+PROD1096,Peter England Men's Formal Shirt,Fashion,Clothing,1899,4.2,57,Peter England,FAS-CLT-PE-FS,In Stock
+PROD1097,Allen Solly Women's Top,Fashion,Clothing,1599,4.3,43,Allen Solly,FAS-CLT-AS-WT,In Stock
+PROD1098,Van Heusen Men's Polo T-Shirt,Fashion,Clothing,1999,4.4,39,Van Heusen,FAS-CLT-VH-POLO,In Stock
+PROD1099,Roadster Men's Casual Shirt,Fashion,Clothing,1299,4.1,66,Roadster,FAS-CLT-RDS-CS,In Stock
+PROD1100,FabIndia Cotton Kurta,Fashion,Ethnic Wear,2299,4.4,31,Fabindia,FAS-ETH-FAB-KURTA,In Stock
+PROD1101,Manyavar Men's Kurta,Fashion,Ethnic Wear,2499,4.5,25,Manyavar,FAS-ETH-MAN-KURTA,In Stock
+PROD1102,Biba Women's Printed Kurta,Fashion,Ethnic Wear,1799,4.3,38,Biba,FAS-ETH-BIB-KURTA,In Stock
+PROD1103,W for Woman Straight Pants,Fashion,Clothing,1999,4.2,34,W,FAS-CLT-W-PANT,In Stock
+PROD1104,Raymond Men's Blazer,Fashion,Formal Wear,6999,4.5,12,Raymond,FAS-FRM-RAY-BLZR,Limited Stock
+PROD1105,Van Heusen Women's Blazer,Fashion,Formal Wear,5999,4.4,15,Van Heusen,FAS-FRM-VH-WBLZ,In Stock
+PROD1106,L'Oreal Paris Revitalift Serum,Beauty,Skin Care,799,4.5,62,L'Oreal,BEA-SKN-LOR-REV,In Stock
+PROD1107,The Derma Co 2% Salicylic Acid,Beauty,Skin Care,599,4.4,81,The Derma Co,BEA-SKN-TDC-SA2,In Stock
+PROD1108,Nivea Soft Moisturizing Cream,Beauty,Skin Care,299,4.3,95,Nivea,BEA-SKN-NIV-SOFT,In Stock
+PROD1109,Cetaphil Gentle Skin Cleanser,Beauty,Skin Care,799,4.6,54,Cetaphil,BEA-SKN-CET-GSC,In Stock
+PROD1110,Mamaearth Vitamin C Face Wash,Beauty,Skin Care,399,4.2,72,Mamaearth,BEA-SKN-MAM-VCFW,In Stock
+PROD1111,Maybelline Fit Me Foundation,Beauty,Makeup,549,4.5,73,Maybelline,BEA-MUP-MAY-FITME,In Stock
+PROD1112,Lakme Absolute Lip Color,Beauty,Makeup,750,4.3,48,Lakme,BEA-MUP-LAK-ALC,In Stock
+PROD1113,Nykaa Matte Lipstick,Beauty,Makeup,699,4.4,41,Nykaa,BEA-MUP-NYK-MLIP,In Stock
+PROD1114,L'Oreal Paris Mascara,Beauty,Makeup,899,4.5,35,Loreal,BEA-MUP-LOR-MASC,In Stock
+PROD1115,Dove Daily Shine Shampoo,Beauty,Hair Care,399,4.4,88,Dove,BEA-HCR-DOV-SHINE,In Stock
+PROD1116,Tresemme Keratin Shampoo,Beauty,Hair Care,499,4.3,67,Tresemme,BEA-HCR-TRE-KER,In Stock
+PROD1117,Head & Shoulders Anti-Dandruff,Beauty,Hair Care,449,4.2,76,Head & Shoulders,BEA-HCR-HNS-AD,In Stock
+PROD1118,Beardo Beard Oil,Beauty,Grooming,399,4.1,53,Beardo,BEA-GRM-BEA-OIL,In Stock
+PROD1119,Gillette Fusion Razor,Beauty,Grooming,699,4.5,49,Gillette,BEA-GRM-GIL-FUS,In Stock
+PROD1120,The Man Company Perfume,Beauty,Fragrance,999,4.3,28,The Man Company,BEA-FRG-TMC-PERF,In Stock
+PROD1121,Tata Sampann Toor Dal 1 kg,Grocery,Pulses,189,4.5,120,Tata Sampann,GRO-PUL-TAT-1KG,In Stock
+PROD1122,Fortune Sunlite Refined Oil 1 L,Grocery,Cooking Oil,149,4.3,150,Fortune,GRO-OIL-FOR-1L,In Stock
+PROD1123,Aashirvaad Atta 5 kg,Grocery,Flour,299,4.6,110,Aashirvaad,GRO-FLR-AAS-5KG,In Stock
+PROD1124,Tata Salt 1 kg,Grocery,Staples,30,4.6,250,Tata,GRO-STP-TAT-SALT,In Stock
+PROD1125,India Gate Basmati Rice 5 kg,Grocery,Rice,599,4.5,92,India Gate,GRO-RIC-IG-5KG,In Stock
+PROD1126,Daawat Basmati Rice 5 kg,Grocery,Rice,649,4.4,86,Daawat,GRO-RIC-DAW-5KG,In Stock
+PROD1127,Surf Excel Matic 2 kg,Grocery,Laundry,399,4.4,74,Surf Excel,GRO-LAU-SUR-2KG,In Stock
+PROD1128,Tide Plus Detergent 2 kg,Grocery,Laundry,299,4.2,86,Tide,GRO-LAU-TID-2KG,In Stock
+PROD1129,Harpic Power Plus 1 L,Grocery,Cleaning,199,4.5,105,Harpic,GRO-CLN-HAR-1L,In Stock
+PROD1130,Vim Dishwash Gel 750 ml,Grocery,Cleaning,179,4.4,112,Vim,GRO-CLN-VIM-750,In Stock
+PROD1131,Kissan Tomato Ketchup 1 kg,Grocery,Condiments,149,4.3,90,Kissan,GRO-CND-KIS-1KG,In Stock
+PROD1132,Tata Tea Gold 1 kg,Grocery,Beverages,549,4.5,68,Tata Tea,GRO-BEV-TAT-1KG,In Stock
+PROD1133,Nescafe Classic 200 g,Grocery,Beverages,399,4.6,73,Nescafe,GRO-BEV-NES-200,In Stock
+PROD1134,Kellogg's Corn Flakes 475 g,Grocery,Breakfast,299,4.4,57,Kellogg'S,GRO-BKF-KEL-475,In Stock
+PROD1135,Britannia NutriChoice 300 g,Grocery,Snacks,135,4.2,105,Britannia,GRO-SNK-BRI-300,In Stock
+PROD1136,Yonex GR 303 Badminton Racket,Sports,Badminton,1299,4.4,43,Yonex,SPT-BAD-YON-GR303,In Stock
+PROD1137,Yonex Astrox Lite 27i,Sports,Badminton,3299,4.5,21,Yonex,SPT-BAD-YON-A27I,In Stock
+PROD1138,Nivia Storm Football,Sports,Football,899,4.2,36,Nivia,SPT-FBL-NIV-STORM,In Stock
+PROD1139,Adidas Al Rihla Football,Sports,Football,1999,4.5,19,Adidas,SPT-FBL-ADI-ALR,In Stock
+PROD1140,SG Test Cricket Bat,Sports,Cricket,6499,4.5,14,Sg,SPT-CRT-SG-TEST,In Stock
+PROD1141,Cosco Basketball Size 7,Sports,Basketball,1199,4.3,28,Cosco,SPT-BSK-COS-S7,In Stock
+PROD1142,Adidas Training Mat,Sports,Fitness,1799,4.4,31,Adidas,SPT-FIT-ADI-MAT,In Stock
+PROD1143,Decathlon Resistance Band Set,Sports,Fitness,999,4.5,65,Decathlon,SPT-FIT-DEC-RBS,In Stock
+PROD1144,Nivia Yoga Mat 6mm,Sports,Fitness,799,4.2,58,Nivia,SPT-FIT-NIV-YM6,In Stock
+PROD1145,Boldfit Adjustable Dumbbells,Sports,Fitness,2499,4.4,23,Boldfit,SPT-FIT-BOL-DUMB,In Stock
+PROD1146,Wakefit Orthopedic Mattress Queen,Furniture,Mattress,15999,4.6,12,Wakefit,FUR-MAT-WKF-QN,In Stock
+PROD1147,Sleepyhead Original Mattress Queen,Furniture,Mattress,13999,4.5,10,Sleepyhead,FUR-MAT-SLP-QN,In Stock
+PROD1148,Nilkamal Plastic Chair,Furniture,Chair,1499,4.2,48,Nilkamal,FUR-CHR-NIL-PC,In Stock
+PROD1149,IKEA LACK Side Table,Furniture,Table,1990,4.4,22,Ikea,FUR-TBL-IKEA-LACK,In Stock
+PROD1150,Godrej Interio Office Chair,Furniture,Office Chair,8999,4.3,16,Godrej Interio,FUR-OFC-GOD-OC,In Stock
+PROD1151,Pepperfry Study Table,Furniture,Study Table,6999,4.2,13,Pepperfry,FUR-STB-PPR-ST,In Stock
+PROD1152,IKEA MALM Bedside Table,Furniture,Table,4990,4.4,18,Ikea,FUR-TBL-IKEA-MALM,In Stock
+PROD1153,Urban Ladder Bookshelf,Furniture,Bookshelf,8499,4.3,9,Urban Ladder,FUR-BKS-URL-5T,Limited Stock
+PROD1154,Wakefit Study Chair,Furniture,Chair,5499,4.4,17,Wakefit,FUR-CHR-WKF-ST,In Stock
+PROD1155,Nilkamal 4 Tier Storage Rack,Furniture,Storage,2999,4.2,26,Nilkamal,FUR-STR-NIL-4T,In Stock
+PROD1156,Dell P2422H 24-inch Monitor,Electronics,Monitor,18990,4.5,18,Dell,ELC-MON-DELL-P2422,In Stock
+PROD1157,LG 27-inch UltraGear Monitor,Electronics,Monitor,24990,4.6,13,Lg,ELC-MON-LG-27UG,In Stock
+PROD1158,Samsung 24-inch LED Monitor,Electronics,Monitor,11990,4.3,27,Samsung,ELC-MON-SAM-24,In Stock
+PROD1159,Logitech K380 Keyboard,Electronics,Keyboard,2995,4.5,39,Logitech,ELC-KBD-LOG-K380,In Stock
+PROD1160,Logitech M331 Silent Mouse,Electronics,Mouse,1695,4.4,47,Logitech,ELC-MSE-LOG-M331,In Stock
+PROD1161,Philips 1200W Steam Iron,Home Appliances,Iron,2499,4.3,32,Philips,HAP-IRN-PHL-1200,In Stock
+PROD1162,Usha 1600W Steam Iron,Home Appliances,Iron,2199,4.2,29,Usha,HAP-IRN-USHA-1600,In Stock
+PROD1163,Kent Grand RO Water Purifier,Home Appliances,Water Purifier,17990,4.5,8,Kent,HAP-WTR-KNT-GRAND,Limited Stock
+PROD1164,Aquaguard Sure Delight RO,Home Appliances,Water Purifier,12990,4.4,11,Aquaguard,HAP-WTR-AQU-SURE,In Stock
+PROD1165,Havells Instanio Water Heater,Home Appliances,Geyser,7999,4.3,14,Havells,HAP-GYS-HAV-INST,In Stock
+PROD1166,Pigeon Stainless Steel Toaster,Kitchen,Toaster,1899,4.2,35,Pigeon,KIT-TST-PIG-SS,In Stock
+PROD1167,Philips Pop-Up Toaster,Kitchen,Toaster,2299,4.4,31,Philips,KIT-TST-PHL-POP,In Stock
+PROD1168,Wonderchef Granite Sauce Pan,Kitchen,Cookware,1499,4.3,28,Wonderchef,KIT-CWK-WDC-SP,In Stock
+PROD1169,Hawkins Stainless Steel Kadai,Kitchen,Cookware,1799,4.5,24,Hawkins,KIT-CWK-HAW-KAD,In Stock
+PROD1170,Milton Thermoware Lunch Set,Kitchen,Lunch Box,999,4.3,46,Milton,KIT-LBX-MIL-SET,In Stock
+PROD1171,Liberty Men's Casual Shoes,Fashion,Footwear,2299,4.2,37,Liberty,FAS-FTW-LIB-CAS,In Stock
+PROD1172,Metro Women's Heels,Fashion,Footwear,2499,4.3,24,Metro,FAS-FTW-MET-HEEL,In Stock
+PROD1173,Wrogn Men's Printed T-Shirt,Fashion,Clothing,1199,4.2,41,Wrogn,FAS-CLT-WRG-TEE,In Stock
+PROD1174,Aurelia Women's Anarkali Kurta,Fashion,Ethnic Wear,2499,4.4,19,Aurelia,FAS-ETH-AUR-ANA,In Stock
+PROD1175,Louis Philippe Men's Formal Trousers,Fashion,Formal Wear,2999,4.5,16,Louis Philippe,FAS-FRM-LP-TRS,In Stock
+PROD1176,Plum Green Tea Face Wash,Beauty,Skin Care,399,4.3,59,Plum,BEA-SKN-PLM-GTFW,In Stock
+PROD1177,Minimalist 10% Niacinamide Serum,Beauty,Skin Care,599,4.5,64,Minimalist,BEA-SKN-MIN-NIA,In Stock
+PROD1178,Mamaearth Onion Hair Oil,Beauty,Hair Care,449,4.2,71,Mamaearth,BEA-HCR-MAM-OIL,In Stock
+PROD1179,Park Avenue Eau De Parfum,Beauty,Fragrance,799,4.3,43,Park Avenue,BEA-FRG-PKA-EDP,In Stock
+PROD1180,Lakme Eyeconic Kajal,Beauty,Makeup,225,4.4,82,Lakme,BEA-MUP-LAK-KAJAL,In Stock
